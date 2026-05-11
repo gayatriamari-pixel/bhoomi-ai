@@ -1,0 +1,25 @@
+{
+  "name": "bhoomi-backend",
+  "version": "1.0.0",
+  "description": "BhoomiAI — Digital Land & Property Records Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js",
+    "seed": "node db/seed.js",
+    "reset": "node db/reset.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.4.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "express-rate-limit": "^7.1.5",
+    "uuid": "^9.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
